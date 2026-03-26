@@ -1,0 +1,5 @@
+{
+  "name": "KeePass Web Manager",
+  "description": "A secure, browser-based KeePass database manager using kdbxweb.",
+  "requestFramePermissions": []
+}
